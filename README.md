@@ -7,14 +7,17 @@ The platform enables students, photographers, club coordinators, and administrat
 
 ---
 
-## 🚀 Live Demo
+## Live Demo
 
-🌐 Live Application:
+🔗 Primary Deployment:
+https://campus-lens-one.vercel.app
+
+🔗 Backup Deployment:
 https://campus-lens-m3cewrzzs-ra-j-at-aroras-projects.vercel.app
 
-📂 GitHub Repository:
-https://github.com/Ra-j-at-arora/CampusLens
+## GitHub Repository
 
+https://github.com/Ra-j-at-arora/CampusLens
 ---
 
 # 🎯 Problem Statement
