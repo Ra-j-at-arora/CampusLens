@@ -19,17 +19,19 @@ https://github.com/Ra-j-at-arora/CampusLens
 
 # 🎯 Problem Statement
 
-College events generate thousands of photos and videos.
+College clubs and societies regularly organize events such as workshops, cultural festivals, technical competitions, trips, photoshoots, and social gatherings. These events generate a large volume of photos and videos.
 
-Finding specific media after an event becomes difficult because:
+However, event media is often scattered across multiple Google Drive folders, personal devices, cloud storage links, and messaging platforms. As a result:
 
-- Media is scattered across multiple platforms.
-- No centralized storage exists.
-- Users cannot easily search for their photos.
-- Event organizers struggle to manage media efficiently.
-- Important event memories become difficult to access.
+* Media becomes difficult to organize and manage.
+* Users struggle to find their photos after events.
+* Event organizers face challenges in maintaining centralized records.
+* Sharing and accessing media becomes inefficient.
+* Event memories are often lost or duplicated across platforms.
 
-CampusLens solves these challenges by providing a centralized AI-powered media management platform.
+CampusLens addresses these challenges by providing a centralized AI-powered Event & Media Management Platform that enables clubs, photographers, and members to upload, organize, discover, and interact with event media efficiently.
+
+The platform combines cloud-based storage, role-based access control, AI-powered image tagging, personalized photo discovery, real-time notifications, and social-media-like engagement features to create a modern and scalable media management solution.
 
 ---
 
