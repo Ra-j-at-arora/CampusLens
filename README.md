@@ -121,6 +121,31 @@ Users can:
 
 ---
 
+## ⬇️ Secure Media Download
+
+CampusLens allows users to download event media directly from the platform.
+
+Features include:
+
+- One-click image download
+- Cloudinary-powered media delivery
+- Dynamic watermark generation
+- Event ownership protection
+
+The downloaded image automatically includes a watermark containing:
+
+- CampusLens
+- Event Name
+- User Role
+
+Example:
+
+CampusLens | Tech Fest 2025 | Club Member
+
+This helps preserve ownership and prevents unauthorized redistribution of event media.
+
+---
+
 ## 🔔 Real-Time Notifications
 
 Firebase Firestore listeners provide:
@@ -291,7 +316,9 @@ React Frontend (Vite + Tailwind)
 6. Gemini generates AI tags
 7. Firestore stores metadata
 8. Users browse and search media
-9. Notifications update in real time
+9. Users interact through likes, comments and tagging
+10. Users can securely download media with watermark protection
+11. Notifications update in real time
 
 ---
 
